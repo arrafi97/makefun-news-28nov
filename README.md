@@ -8,42 +8,48 @@ Entry for the make.fun bounty [Sum up 28 November's world news in one image](htt
 a newspaper front page for Saturday 28 November 2026, drawn by hand as
 HTML/CSS/SVG in `entry.html` and rendered to a 1024×1024 PNG in this session.
 
-The front page carries **41 dated, verified stories across 10 regions and
-23 fields**: a hero row on the KMT holding Taipei as Taiwan votes
-(Chiang Wan-an re-elected mayor, 53.8%; the DPP wins 10 of 22 seats, up
-from five, and the nuclear referendum passes), the Kunar school blast
-(10 killed, 110 hurt, most of them children; officials blame depot
-negligence), and Russia claiming 1,246 drones downed overnight (a record
-claim, labelled SAID), each with a "WHY IT MATTERS" line; 10 more
-illustrated stories (Victoria voting Labor out after 12 years, the
-Falklands tribunal rejecting Argentina 18–3, the Myanmar airstrike on a
-wedding, Netanyahu offering Eisenkot the first turn as prime minister,
-Black Friday online spend hitting a record $13.1bn, Macy's 100th parade
-marching two days late, Palmeiras winning the Copa Libertadores, the
-Tiangong crew handover, a magnitude-5.0 quake rattling Los Angeles, and
-the funerals of two MSF guards in Gaza), all numbered 1–13; a KPI strip
-of the day's six big numbers (53.8%, 10 · 110, 1,246, 12 yrs, $13.1bn,
-M5.0); a dot-matrix world map with pins 1–13 colour-matched to the
-numbered stories by region, plus a region legend; a prominent THE DAY IN
-UTC strip; a readable HOW SURE legend (DONE / OFFICIAL / REPORTED / SAID)
-on every illustrated story; a date check that leaves out other days'
-news — the Peru helicopter crash (Thu 26–Fri 27), the Uganda Ebola mRNA
-trial launch (Fri 27) and the IRGC tanker-mine claim (late Fri 27), all
-three carried as Saturday stories by other top entries, plus the Kuwait
-drone deaths, EU budget summit failure, Mackenzie verdict, Bundestag
-budget and MSF clinic strike; and 28 more stories in the numbered
-two-column "And also" list (stories 14–41, each with a region-colour dot
-and its source), including the Gulf of Aden boarding, the Crete rescue of
-about 1,000 migrants, the Kamchatka M6.7 quake and the Karachi
-building-collapse toll reaching 11. Every figure was checked against
-reporting published on 28 November 2026 — see `SOURCES.md`. The PNG is
-rendered losslessly at 1024×1024, 345,408 bytes (bright large hero
-scenes, a dot-matrix map and a two-column list; legibility over density,
-per the news26 v2 lesson).
+This is v2 of the entry (it replaces v1, same repository): **43 dated,
+verified stories across 12 regions and 23 fields**. The hero row is the
+KMT holding Taipei as Taiwan votes — Chiang Wan-an re-elected mayor with
+53.7% to Shen's 45.7% (final count), drawn with a seat bar for the 22
+mayor/county posts (KMT 11, DPP 10, independent 1) and the nuclear
+referendum passing at 62% yes — plus the Kunar school blast (10 killed,
+110 hurt, most of them children; officials blame depot negligence) and
+Russia claiming 1,246 drones downed overnight (a record claim, labelled
+CLAIM), each with a "WHY IT MATTERS" line; 10 more illustrated stories
+(Victoria voting Labor out after 12 years, the Falklands tribunal
+rejecting Argentina 18–3, the Myanmar airstrike on a wedding, Netanyahu
+offering Eisenkot the first turn as prime minister, Black Friday online
+spend hitting a record $13.1bn, Macy's 100th parade marching two days
+late, Palmeiras winning the Copa Libertadores, the Tiangong crew
+handover, a magnitude-5.0 quake rattling Los Angeles, and the funerals
+of two MSF guards in Gaza), all numbered 1–13, with "WHY IT MATTERS" on
+8 scenes in total; a KPI strip of the day's six big numbers (53.7%,
+10 · 110, 1,246, 12 yrs, $13.1bn, M5.0); a world map with numbered pins
+1–13 colour-matched to the numbered stories by region, plus a numbered
+map legend naming each pin; a prominent THE DAY IN UTC strip; a readable
+HOW SURE legend (CONFIRMED / OFFICIAL / REPORTED / CLAIM) on every
+illustrated story; a date check that leaves out other days' news — the
+Peru helicopter crash (Thu 26–Fri 27), the Uganda Ebola mRNA trial
+launch (Fri 27) and the IRGC tanker-mine claim (late Fri 27), all three
+carried as Saturday stories by other top entries, plus the Kuwait drone
+deaths, EU budget summit failure, Mackenzie verdict, Bundestag budget
+and MSF clinic strike; and 30 more stories in the numbered three-column
+"And also" list (stories 14–43, each with a bold place lead-in, a
+region-colour dot and its source), including the Gulf of Aden boarding,
+the Crete rescue of about 1,000 migrants, the Kamchatka M6.7 quake, the
+Karachi building-collapse toll reaching 11, S&P lifting Uzbekneftegaz
+to BB (Central Asia, story 42) and Jamaica warning that Haitian gangs
+are eyeing its coast (Caribbean, story 43). The orbit story is tagged
+SPACE, a twelfth region alongside Central Asia and the Caribbean. Every
+figure was checked against reporting published on 28 November 2026 —
+see `SOURCES.md`. The PNG is rendered losslessly at 1024×1024, 342,596
+bytes (bright large hero scenes, a solid-land map with numbered pins and
+a three-column list; legibility over density, per the news26 v2 lesson).
 
 `main.ts` (Node 22, standard library only, no network) writes the image to
 `$MAKEFUN_OUTPUT_DIR/entry.png` (default `/output`). The PNG bytes are
 embedded in `main.ts` as base64, so the program is fully self-contained and
 deterministic — both runs write the same bytes.
 
-PNG sha256: `f5e4d83c8b7b2c7bc00aa751a4ff19923c2cda2e63e168450987ac1478ce0f15`
+PNG sha256: `36db932d31acb1847de3ee63c6634a5e7f81934119324ae52389d2c6c2243da2`
